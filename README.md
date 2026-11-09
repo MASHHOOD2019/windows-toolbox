@@ -28,6 +28,16 @@ python toolbox.py
 
 Pick a number from the menu. Every destructive action asks for confirmation first.
 
+## Troubleshooting
+
+**"Python was not found" / Microsoft Store popup on Windows 11**
+
+Windows catches the `python` command with a Microsoft Store shortcut, so the real Python never runs. Fix it in this order:
+
+1. Run `py toolbox.py` instead. The `py` launcher usually skips the shortcut.
+2. If `py` also fails, Python is not installed. Install it from python.org and tick "Add python.exe to PATH" during setup.
+3. If Python is installed but `python` still opens the Store: Settings > Apps > Advanced app settings > App execution aliases, turn OFF `python.exe` and `python3.exe`.
+
 ## How it works
 
 ```
